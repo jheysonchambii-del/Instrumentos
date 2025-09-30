@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Personal</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+ 
+  <header>
+    <img src="fotos y gifs/portada.jpg" alt="Banner Portafolio" class="banner">
+    <h1>Nuevos productos en stock para Viento y Percusion</h1>
+    <p>Estudiante, diseñador gráfico boliviano</p>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Productos</a>
+      <a href="#">Contactos</a>
+    </nav>
+  </header>
+
+  <main class="container">
+   
+    <aside class="sidebar">
+      <h2>Enlaces Rápidos</h2>
+      <ul>
+        <li><a href="#" onclick="mostrarProyecto('proyecto1')">Ver Producto 1</a></li>
+        <li><a href="#" onclick="mostrarProyecto('proyecto2')">Ver Producto 2</a></li>
+        <li><a href="#" onclick="mostrarProyecto('proyecto3')">Ver Producto 3</a></li>
+      </ul>
+    </aside>
+
+    <section class="viewer">
+      <h2>Visualizador de Productos</h2>
+      <div id="contenido">
+        <h3>Productos en stock</h3>
+        <p>Nuevos productos en stock</p>
+        <img src="fotos y gifs/COSAS.gif" alt="Trompeta Sagitario">
+        <p>Ideal para estudiantes, principiantes, bandas y profecionales</p>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Destacados</h2>
+      <ul>
+        <li><a href="#" onclick="mostrarProyecto('proyecto1')">Trompeta Sagitario</a></li>
+        <li><a href="#" onclick="mostrarProyecto('proyecto2')">Clarinete Scorpions Blanco</a></li>
+        <li><a href="#" onclick="mostrarProyecto('proyecto3')">Tambor Yamaha</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Productos y fotos - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    function mostrarProyecto(id) {
+      const contenido = document.getElementById("contenido");
+
+      if (id === "proyecto1") {
+        contenido.innerHTML = `
+          <h3>Producto: Trompeta Sagitario </h3>
+          <p>Trompeta Color negro con textura detallada</p>
+          <img src="fotos y gifs/Gemini_Generated_Image_bmpgtlbmpgtlbmpg.png" alt="Proyecto Jukumari">
+          <p>Trompeta con detalles elegantes para profecionales.</p>
+        `;
+      } else if (id === "proyecto2") {
+        contenido.innerHTML = `
+          <h3>Producto: Clarinete Scorpions Blanco</h3>
+          <p>Clarinete elegante color blanco ideal para escolares y semi profecionales </p>
+          <img src="fotos y gifs/Gemini_Generated_Image_sly0i3sly0i3sly0.png" alt="Proyecto Lego">
+          <p>Clarinete Color Blanco nuevo stock</p>
+        `;
+      } else if (id === "proyecto3") {
+        contenido.innerHTML = `
+          <h3>Producto: Tambor Yamaha</h3>
+          <p>Tambor ideal para escolares y profesionales</p>
+          <img src="fotos y gifs/TAMBOR.png" alt="Proyecto Zim">
+          <p>Nuevo stockj de Tambores importados</p>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>
